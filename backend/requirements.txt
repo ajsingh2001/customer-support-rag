@@ -7,3 +7,4 @@ faiss-cpu
 pypdf
 google-generativeai
 python-multipart
+python-dotenv
